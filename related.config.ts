@@ -110,6 +110,7 @@ export const relatedLinks: Record<string, RelatedLink[]> = {
     { href: '/architecture-patterns/event-driven', label: 'Event-Driven Architecture', type: 'chapter' },
     { href: '/blog/message-queue-vs-pub-sub', label: 'Queue vs Pub/Sub', type: 'blog' },
     { href: '/blog/circuit-breaker', label: 'Circuit Breaker', type: 'blog' },
+    { href: '/blog/indian-upi-system', label: 'Indian UPI System Design', type: 'blog' },
   ],
   'blog/hot-key-problem': [
     { href: '/blog/cache-stampede-thundering-herd', label: 'Cache Stampede', type: 'blog' },
@@ -126,5 +127,11 @@ export const relatedLinks: Record<string, RelatedLink[]> = {
     { href: '/blog/circuit-breaker', label: 'Circuit Breaker', type: 'blog' },
     { href: '/blog/load-shedding', label: 'Load Shedding', type: 'blog' },
     { href: '/blog/cache-stampede-thundering-herd', label: 'Cache Stampede', type: 'blog' },
+  ],
+  'blog/indian-upi-system': [
+    { href: '/data-consistency/acid-properties', label: 'ACID Properties', type: 'chapter' },
+    { href: '/data-consistency/distributed-transactions', label: 'Distributed Transactions', type: 'chapter' },
+    { href: '/capacity-estimation/calculations', label: 'Capacity Calculations', type: 'chapter' },
+    { href: '/blog/transactional-outbox-pattern', label: 'Transactional Outbox', type: 'blog' },
   ],
 }

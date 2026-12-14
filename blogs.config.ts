@@ -103,4 +103,12 @@ export const blogMeta: Record<string, BlogMeta> = {
     tags: ['system-design'],
     readTime: 2,
   },
+  'indian-upi-system': {
+    title: 'Indian UPI System Design',
+    date: '2026-12-14',
+    description:
+      'Design a UPI-style instant payment rail: link bank accounts to UPI IDs, resolve receivers, authorize transfers through PSPs and NPCI, and meet ACID correctness, idempotency, low latency, and scale on the order of tens of thousands of TPS at peak.',
+    tags: ['system-design'],
+    readTime: 2,
+  },
 }
